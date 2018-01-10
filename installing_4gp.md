@@ -1,2 +1,45 @@
 # Installing 4GP
 
+4GP is distributed with a standard `setuptools` installation script `setup.py` which allows you to install its
+constituent modules into your local python environment.
+
+We strongly recommended that you install them in a python virtual
+environment, rather than tampering with your
+system-wide python installation.
+
+Follow these steps in a Linux shell to do this:
+
+```
+# Check out code from GitHub
+git clone https://github.com/dcf21/4most-4gp.git
+
+# Set up a python virtual environment
+virtualenv virtualenv
+source virtualenv/bin/activate
+pip install numpy scipy astropy MySQL-python flask
+
+# Install 4GP code
+cd src/pythonModules/fourgp_speclib
+python setup.py install
+cd ../fourgp_cannon
+python setup.py install
+cd ../fourgp_degrade
+python setup.py install
+cd ../fourgp_rv
+python setup.py install
+cd ../fourgp_specsynth
+python setup.py install
+cd ../fourgp_telescope_data
+python setup.py install
+cd ../fourgp_fourfs
+python setup.py install
+
+# Create API documentation using sphinx
+pip install Sphinx
+cd ../../../docs
+make html
+
+# View HTML documentation
+# At this point you need to edit your Apache configuration and point a webserver at the directory
+# docs/_build/html
+```
