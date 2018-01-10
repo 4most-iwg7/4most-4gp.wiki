@@ -1,8 +1,20 @@
 # 4GP Dependencies
 
-Before you start, you'll want to make sure you have all the dependencies you need to build Turbospectrum, 4FS, and the other tools that 4GP wraps.
+Before you start, you need to have all the dependencies you need to build Turbospectrum, 4FS, and the other tools that 4GP wraps.
 
-Under Ubuntu, the packages you need are as follows:
+These packages and libraries are as follows:
+
+* *git* (required to check the code out from GitHub)
+* *SQLite3* (including the python-sqlite3 binding)
+* *MySQL* (including the libmysqlclient and python-mysql bindings)
+* *python-virtualenv* (required to set up a python virtual environment)
+* *libchealpix-dev* (required to build and install 4FS)
+* *python-healpy* (required to build and install 4FS)
+* *libcfitsio3-dev* (required to build and install 4FS)
+* *gfortran* (required to build and install 4FS)
+* *python-tk* (required to use the 4GP Spectrum Browser)
+
+Under Ubuntu Linux, the packages you need to install are as follows:
 
 Ubuntu 16.04:
 
