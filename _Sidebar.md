@@ -1,6 +1,6 @@
 Introduction
 
-* [About 4GP](about)
+* [About 4GP](Home)
 
 * [Code structure](code_structure)
 
