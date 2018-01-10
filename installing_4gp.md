@@ -12,12 +12,12 @@ Follow these steps in a Linux shell to do this:
 ```
 # Check out code from GitHub
 git clone https://github.com/dcf21/4most-4gp.git
-
+ 
 # Set up a python virtual environment
 virtualenv virtualenv
 source virtualenv/bin/activate
 pip install numpy scipy astropy MySQL-python flask
-
+ 
 # Install 4GP code
 cd src/pythonModules/fourgp_speclib
 python setup.py install
@@ -33,12 +33,12 @@ cd ../fourgp_telescope_data
 python setup.py install
 cd ../fourgp_fourfs
 python setup.py install
-
+ 
 # Create API documentation using sphinx
 pip install Sphinx
 cd ../../../docs
 make html
-
+ 
 # View HTML documentation
 # At this point you need to edit your Apache configuration and point a webserver at the directory
 # docs/_build/html

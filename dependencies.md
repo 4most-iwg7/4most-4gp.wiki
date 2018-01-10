@@ -14,7 +14,7 @@ These packages and libraries are as follows:
 * *gfortran* (required to build and install 4FS)
 * *python-tk* (required to use the 4GP Spectrum Browser)
 
-Under Ubuntu Linux, the packages you need to install are as follows:
+Under Ubuntu Linux, you can install all these packages with a single command, as follows:
 
 Ubuntu 16.04:
 

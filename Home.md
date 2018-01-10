@@ -36,7 +36,7 @@ code, which should always correspond to the latest stable release. If you click
 on the "branches" dropdown menu, you can select a different version of the code
 to download.
 
-Stable released are given date stamps, for example, `release-2018-01-09-1`. The
+Stable releases are given date stamps, for example, `release-2018-01-09-1`. The
 master branch points to the most recent release. The `dev` branch is not stable
 and should be used with extreme caution.
 
