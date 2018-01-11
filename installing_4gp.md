@@ -3,6 +3,8 @@
 4GP is distributed with a standard `setuptools` installation script `setup.py` which allows you to install its
 constituent modules into your local python environment.
 
+Note that 4GP is currently only tested against python 2.7.
+
 We strongly recommended that you install them in a python virtual
 environment, rather than tampering with your
 system-wide python installation.
