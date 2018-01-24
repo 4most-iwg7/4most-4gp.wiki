@@ -8,6 +8,7 @@ These packages and libraries are required:
 
 * *git* (required to check the code out from GitHub)
 * *SQLite3* (including the python-sqlite3 binding; you can test for this by typing `import sqlite3` into a python terminal)
+* *python-matplotlib* (required to use the 4GP Spectrum Browser and the Cannon; you can test for this by typing `import matplotlib` into a python terminal)
 * *python-tk* (required to use the 4GP Spectrum Browser and the Cannon; you can test for this by typing `import tkinter` into a python terminal)
 
 The following packages are strongly recommended:
@@ -29,11 +30,12 @@ Under Ubuntu Linux, you can install all these packages with a single command, as
 Ubuntu 16.04:
 
 ```
-apt-get install git python-sqlite3 mysql-server libmysqlclient-dev python-virtualenv libhealpix-cxx-dev libchealpix-dev libcfitsio3-dev python-healpy gfortran python-tk
+apt-get install git python-sqlite3 mysql-server libmysqlclient-dev python-virtualenv libhealpix-cxx-dev libchealpix-dev libcfitsio3-dev python-healpy gfortran python-tk python-matplotlib
 ```
 
 Ubuntu 14.04:
 
 ```
-apt-get install git python-sqlite mysql-server libmysqlclient-dev python-virtualenv libcfitsio3-dev libblas-dev liblapack-dev libblas3gf liblapack3gf gfortran python-tk
+apt-get install git python-sqlite mysql-server libmysqlclient-dev python-virtualenv libcfitsio3-dev libblas-dev liblapack-dev libblas3gf liblapack3gf gfortran python-tk python-matplotlib
+apt-get build-dep python-matplotlib
 ```

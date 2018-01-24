@@ -1,8 +1,19 @@
 # Installing the tools wrapped by 4GP
 
-You will probably also want to install Turbospectrum and 4FS, if you envisage synthesising your own spectra. Note that this is only necessary if you plan to use the `fourgp_specsynth` and `fourgp_fourfs` modules respectively.
+You will probably also want to install the Cannon, Turbospectrum and / or 4FS, depending how you envisage using 4GP.
+Note that this is only necessary if you plan to use the `fourgp_cannon`, `fourgp_specsynth` and `fourgp_fourfs` modules respectively.
 
 In due course, your 4GP installation will also need to know the paths to these tools so that it can invoke them as required. You can configure search paths whenever you invoke the wrappers for these tools.
+
+### Installing the Cannon
+
+At the time of writing their are various branches of Annie's Lasso with different APIs. The following branch uses Andy Casey's latest development API, which is the one 4GP expects:
+
+```
+git clone -b develop https://github.com/dcf21/AnniesLasso.git
+cd AnniesLasso
+python setup.py install
+```
 
 ### Installing Turbospectrum
 
@@ -42,13 +53,3 @@ make
 ```
 
 Note that the 4MOST GitLab account is password protected, so you will need to get your own account before you will be able to check out the code.
-
-### Installing the Cannon
-
-At the time of writing their are various branches of Annie's Lasso with different APIs. The following branch uses Andy Casey's latest development API, which is the one 4GP expects:
-
-```
-git checkout https://github.com/dcf21/AnniesLasso.git develop
-cd AnniesLasso
-python setup.py install
-```

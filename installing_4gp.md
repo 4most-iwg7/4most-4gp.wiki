@@ -18,7 +18,7 @@ git clone https://github.com/dcf21/4most-4gp.git
 # Set up a python virtual environment
 virtualenv virtualenv
 source virtualenv/bin/activate
-pip install numpy scipy astropy MySQL-python flask
+pip install numpy scipy astropy MySQL-python flask matplotlib
  
 # Install 4GP code
 cd src/pythonModules/fourgp_speclib
@@ -45,3 +45,6 @@ make html
 # At this point you need to edit your Apache configuration and point a webserver at the directory
 # docs/_build/html
 ```
+
+After doing this, you probably want to move on to install some of the
+[tools which 4GP wraps](tools_wrapped).
