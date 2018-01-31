@@ -10,7 +10,7 @@ In due course, your 4GP installation will also need to know the paths to these t
 At the time of writing their are various branches of Annie's Lasso with different APIs. The following branch uses Andy Casey's latest development API, which is the one 4GP expects:
 
 ```
-git clone -b develop https://github.com/dcf21/AnniesLasso.git
+git clone https://github.com/dcf21/AnniesLasso.git
 cd AnniesLasso
 python setup.py install
 ```
