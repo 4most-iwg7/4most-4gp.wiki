@@ -21,6 +21,7 @@ The following packages are needed to run certain parts of 4GP:
 * *python-healpy* (required to build and install 4FS)
 * *libcfitsio3-dev* (required to build and install 4FS)
 * *gfortran* (required to build and install Turbospectrum)
+* *pyphot* (required to do photometry on spectra)
 * *MySQL* (including the libmysqlclient and python-mysql bindings -- currently only required by the 4GP unit tests, so not very important)
 
 ## Ubuntu installation instructions
