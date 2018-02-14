@@ -15,6 +15,16 @@ cd AnniesLasso
 python setup.py install
 ```
 
+### Installing pyphot
+
+The pyphot source code can be obtained from a GitHub repository. We maintain our own fork of the repository with branches labelled `release-2018-01-12-1`, etc, to indicate versions which are compatible with each release of 4GP.
+
+```
+git clone https://github.com/dcf21/pyphot.git
+cd pyphot
+python setup.py install
+```
+
 ### Installing Turbospectrum
 
 If you want to synthesize spectra using Turbospectrum, the following commands will download and install it for you.
