@@ -7,7 +7,13 @@ In due course, your 4GP installation will also need to know the paths to these t
 
 ### Installing the Cannon
 
-At the time of writing their are various branches of Annie's Lasso with different APIs. The following branch uses Andy Casey's latest development API, which is the one 4GP expects:
+At the time of writing, there are various branches of the Cannon (also known as Annie's Lasso), and each has its
+own different API. To avoid confusion, we have our own 4GP [GitHub repository](https://github.com/dcf21/AnniesLasso) containing the version of the Cannon
+that we use. This is a fork of a recent version released by Andy Casey.
+
+Within this repository, there are branches named after each release of 4GP, e.g. `release-2018-09-01-1`. These
+contain the versions of the Cannon expected by each release of 4GP with the same name. The `master` branch
+always represents the most recent stable release.  
 
 ```
 git clone https://github.com/dcf21/AnniesLasso.git
@@ -15,9 +21,15 @@ cd AnniesLasso
 python setup.py install
 ```
 
+Do not use the `dev` branch in this repository. It contains the latest release of the Cannon by Andy Casey,
+which has some bugs which are unresolved at the time of writing. It produces *worse* results than before.
+
 ### Installing pyphot
 
-The pyphot source code can be obtained from a GitHub repository. We maintain our own fork of the repository with branches labelled `release-2018-01-12-1`, etc, to indicate versions which are compatible with each release of 4GP.
+
+The pyphot source code can be obtained from a GitHub repository. As with the Cannon,
+we maintain our own fork of the repository with branches labelled `release-2018-01-12-1`,
+etc, to indicate versions which are compatible with each release of 4GP.
 
 ```
 git clone https://github.com/dcf21/pyphot.git
