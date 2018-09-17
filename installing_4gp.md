@@ -29,7 +29,7 @@ pip install numpy scipy astropy MySQL-python flask tables
 pip install matplotlib==1.5.3
 
 # These additional packages are required by Sergey's RV code
-pip install pyyaml numdifftools pandas
+pip install pyyaml numdifftools pandas functools32
 
 # Install 4GP code
 cd src/pythonModules/fourgp_speclib
