@@ -14,12 +14,23 @@ Follow these steps in a Linux shell to do this:
 ```
 # Check out code from GitHub
 git clone https://github.com/dcf21/4most-4gp.git
+
+# Sometimes this line is necessary if your locale is broke
+export LC_ALL=C
  
 # Set up a python virtual environment
 virtualenv virtualenv
 source virtualenv/bin/activate
-pip install numpy scipy astropy MySQL-python flask matplotlib tables
- 
+
+# Install some of the python packages we required
+pip install numpy scipy astropy MySQL-python flask tables
+
+# I recommend installing an old version of matplotlib, as the latest has additional dependencies
+pip install matplotlib==1.5.3
+
+# These additional packages are required by Sergey's RV code
+pip install pyyaml numdifftools pandas
+
 # Install 4GP code
 cd src/pythonModules/fourgp_speclib
 python setup.py install
