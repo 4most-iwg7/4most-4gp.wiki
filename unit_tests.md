@@ -3,7 +3,7 @@
 The 4GP code comes with a set of unit tests to validate your installation.
 These use the python `unittest` framework.
 
-The tests that this runs include building a number of spectrum libraries using both SQLite and MySQL
+These tests include building a number of spectrum libraries using both SQLite and MySQL
 databases. For all the tests to pass, you need to create a local MySQL database
 for it to use
 called `fourgp_unittest`.
@@ -23,7 +23,7 @@ You can run the unit tests as follows:
 
 ```
 source virtualenv/bin/activate
-cd src/pythonModules/fourgp_speclib/fourgp_speclib/tests
+cd 4most-4gp/src/pythonModules/fourgp_speclib/fourgp_speclib/tests
 python -m unittest discover
 ```
 

@@ -1,10 +1,10 @@
 # 4GP Dependencies
 
-Before you start, you need to have all the dependencies you need to build Turbospectrum, 4FS, and the other tools that 4GP wraps.
+Before installing 4GP, you need to make sure that you have all the software packages which are required to build Turbospectrum, 4FS, and the other tools that 4GP wraps.
 
-4GP has currently only been tested on python 3.5.
+4GP has currently only been tested on python 3.5, and so you will need to have access to this version of Python.
 
-The following external packages and libraries are required:
+In addition, the following external packages and libraries are required:
 
 * **git** - required to check the code out from GitHub
 * **SQLite3** - including the python-sqlite3 binding; you can test for this by typing `import sqlite3` into a python terminal
@@ -27,20 +27,30 @@ The following packages are needed to run certain parts of 4GP:
 
 ## Ubuntu installation instructions
 
-Under Ubuntu Linux, you can install all these packages with a single command, as follows:
+Under Ubuntu Linux, you can install all these packages with the in-built package manager, as follows:
 
-Ubuntu 16.04:
+#### Ubuntu 18.04
+
+```
+apt-get install git python-sqlite mysql-server libmysqlclient-dev python-virtualenv libhealpix-cxx-dev libchealpix-dev libcfitsio-dev python-healpy gfortran python-tk python-matplotlib sqlite3 python3-dev
+```
+
+The visualisation scripts use a plotting package called `Pyxplot`, which is unfortunately not packaged within Ubuntu 18.04. You can download it and build it from source here:
+
+https://github.com/dcf21/pyxplot9
+
+#### Ubuntu 16.04
 
 ```
 apt-get install git python-sqlite mysql-server libmysqlclient-dev python-virtualenv libhealpix-cxx-dev libchealpix-dev libcfitsio3-dev python-healpy gfortran python-tk python-matplotlib sqlite3 python3-dev pyxplot
 ```
 
-Ubuntu 14.04:
+#### Ubuntu 14.04
+
+Note that owing to this issue described on [StackOverflow](https://stackoverflow.com/questions/17426087/why-pythonsqlite3-is-extremely-slow), the pipeline runs very slowly on Ubuntu 14.04.
 
 ```
 apt-get install git python-sqlite mysql-server libmysqlclient-dev python-virtualenv libcfitsio3-dev libblas-dev liblapack-dev libblas3gf liblapack3gf gfortran python-tk python-matplotlib sqlite3 python3-dev pyxplot
 apt-get build-dep python-matplotlib
 ```
-
-Note that owing to this issue described on [StackOverflow](https://stackoverflow.com/questions/17426087/why-pythonsqlite3-is-extremely-slow), the pipeline runs very slowly on Ubuntu 14.04.
 

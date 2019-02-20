@@ -1,17 +1,37 @@
 # Installing the tools wrapped by 4GP
 
-You will probably also want to install the Cannon, Turbospectrum and / or 4FS, depending how you envisage using 4GP.
-Note that this is only necessary if you plan to use the `fourgp_cannon`, `fourgp_specsynth` and `fourgp_fourfs` modules respectively.
+Depending what tasks you envisage doing with 4GP, you will almost certainly need to install some of the software
+packages it provides wrappers for - for example, the Cannon, Turbospectrum or 4FS.
 
-In due course, your 4GP installation will also need to know the paths to these tools so that it can invoke them as required. You can configure search paths whenever you invoke the wrappers for these tools.
+Note that you do not need to install tools that you are not going to use.
+
+### Installation paths
+
+When you install these tools, 4GP needs to be able to find them.
+
+By far the simplest approach is if you install each tool in the same directory where you keep your working copies of `4most-4gp` and `4most-4gp-scripts`. Thus, after installing various tools, this directory might look as follows:
+
+```bash
+dcf21@astrolabe:~/iwg7_pipeline$ ls
+4most-4gp                  downloads         idl_packages    rvspecfit
+4most-4gp-scripts          forwardModelling  interpol_marcs  sme
+4most-iwg7-pipeline-tests  fromBengt         OpSys           TheCannon
+4MOST_testspectra          fromKeith         pepsi           turbospectrum-15.1
+AnniesLasso                hot_stars         pyphot          virtualenv
+```
+
+This is the default place where 4GP looks to find each tool, and if they are installed in this way then you will not need to explicitly tell it where to look.
+
+You are permitted to install these tools in a different location, but then you will need to pass configuration
+parameters to a number of 4GP's modules (usually called `binary_path`) to tell it where to find each tool.
 
 ### Installing the Cannon
 
 At the time of writing, there are various branches of the Cannon (also known as Annie's Lasso), and each has its
 own different API. To avoid confusion, we have our own 4GP [GitHub repository](https://github.com/dcf21/AnniesLasso) containing the version of the Cannon
-that we use. This is a fork of a recent version released by Andy Casey.
+that we use. This is a fork of a version released by Andy Casey in 2007.
 
-Within this repository, there are branches named after each release of 4GP, e.g. `release-2018-09-01-1`. These
+Within this repository, there are branches named after each release of 4GP, e.g. `release-2019-03-01-1`. These
 contain the versions of the Cannon expected by each release of 4GP with the same name. The `master` branch
 always represents the most recent stable release.  
 
@@ -44,24 +64,36 @@ If you want to synthesize spectra using Turbospectrum, the following commands wi
 Download the code, as follows:
 
 ```
+# Fetch the Turbospectrum source code
 wget http://www.pages-perso-bertrand-plez.univ-montp2.fr/DATA/Turbospectrum-v15.1.tar.gz
+
+# Fetch the interpol source code, which is used to interpolate MARCS models
 wget http://marcs.astro.uu.se/documents/auxiliary/interpol_marcs.tar.gz
 ```
 
 Proceed to build the tools as follows:
 
 ```
+# Unpack Turbospectrum and build it from source
 tar xvfz Turbospectrum-v15.1.tar.gz
 mv EXPORT-15.1 turbospectrum-15.1
 cd turbospectrum-15.1/exec-gf-v15.1/
 make
 
+# Unpack interpol and build it from source
+cd ../..
 tar xvfz interpol_marcs.tar.gz
 cd interpol_marcs
 gfortran interpol_modeles.f -o interpol_modeles
 ```
 
 For more information, read the README.md file in the fourgp_specsynth directory.
+
+You will also need to obtain a copy of the MARCS grid of model atmospheres, and a suitable line list for the
+4MOST spectral range. Your best bet is to ask us to supply you with this data, which is stored in the following
+directory on a computer in Lund:
+
+```rsync -av dcf21@astrolabe.astro.lu.se:iwg7_pipeline/fromBengt .```
 
 ### Installing 4FS
 
