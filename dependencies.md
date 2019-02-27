@@ -35,9 +35,15 @@ Under Ubuntu Linux, you can install all these packages with the in-built package
 apt-get install git python-sqlite mysql-server libmysqlclient-dev python-virtualenv libhealpix-cxx-dev libchealpix-dev libcfitsio-dev python3-healpy gfortran python3-tk python3-matplotlib sqlite3 python3-dev
 ```
 
-The visualisation scripts use a plotting package called `Pyxplot`, which is unfortunately not packaged within Ubuntu 18.04. You can download it and build it from source here:
+The visualisation scripts use a plotting package called `Pyxplot`, which is unfortunately not packaged within Ubuntu 18.04. You can download it and build it from source as follows:
 
-https://github.com/dcf21/pyxplot9
+```
+git clone https://github.com/dcf21/pyxplot9.git
+cd pyxplot9/
+./configure
+make
+sudo make install
+```
 
 #### Ubuntu 16.04
 
