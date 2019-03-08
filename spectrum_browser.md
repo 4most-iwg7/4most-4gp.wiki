@@ -21,7 +21,7 @@ tar xvfz vendor_code.tar.gz
 Once you have all the dependencies installed, you can start the browser as follows:
 
 ```
-python spectrumBrowser.py --library-path ../../../workspace
+python spectrumBrowser.py --library-path ../../../4most-4gp-scripts/workspace
 ```
 
 Once you start the python script,
